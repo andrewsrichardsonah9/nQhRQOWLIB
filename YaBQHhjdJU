@@ -1,0 +1,22 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+selected_color = random.choice(colors)
+print("Selected color:", selected_color)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print("Shuffled numbers:", numbers)
+
+dice_roll = random.randint(1, 6)
+print("Dice roll result:", dice_roll)
+
+word = "hello"
+random_letters = ''.join(random.sample(word, len(word)))
+print("Randomly shuffled word:", random_letters)
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+selected_name = random.choices(names, k=2)
+print("Selected names:", selected_name)
+```
